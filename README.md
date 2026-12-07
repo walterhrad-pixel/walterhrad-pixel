@@ -19,7 +19,7 @@ WALTER ONYANGO
  
 I'm a software development apprentice at **Zone01 Kisumu**, Kenya — a peer-driven, project-based programme where you learn by shipping real things.
  
-I came in with zero prior experience. Now I build backend systems in Go, wrangle APIs, containerize things that shouldn't break, and write about it all publicly. My direction is **cybersecurity**, **cloud security**, and **AI/ML in security contexts** — I'm working toward that intersection deliberately.
+I build backend systems in Go, wrangle APIs, containerize things that shouldn't break, and write about it all publicly. My direction is **cybersecurity**, **cloud security**, and **AI/ML in security contexts** — I'm working toward that intersection deliberately.
  
 When I'm not writing code, I'm writing articles on dev.to or breaking my Linux setup.
  
