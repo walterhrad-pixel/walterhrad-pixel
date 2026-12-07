@@ -61,21 +61,6 @@ When I'm not writing code, I'm writing articles on dev.to or breaking my Linux s
 ![Bitcoin](https://img.shields.io/badge/Bitcoin-F7931A?style=flat&logo=bitcoin&logoColor=white)
 ![Lightning Network](https://img.shields.io/badge/Lightning_Network-792EE5?style=flat&logo=lightning&logoColor=white)
 
-## 🚀 Projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| **MeshGuard** | Resilience layer for Lightning payments on unreliable networks — 2nd place at Kisumu Lightning Dev Bootcamp | Go, LND, Bitcoin Core, React, WebSockets |
-| **KeepSafe** | Personal safety mobile app with real-time features | React Native, Node.js/Express, TypeScript |
-| **Forum** | Full-stack discussion platform with JWT auth | Go, SQLite |
-| **lem-in** | Ant farm pathfinding with max-flow optimization | Go |
-| **push-swap** | Two-stack sorting with BFS optimal solver | Go |
-| **Vaultly** | Password manager with secure auth | Firebase Auth |
-| **NETWATCH** (In progress)| WiFi access manager with admin dashboard | Go, React/Vite |
-| **Givly**(Paused) | Blockchain-based donation platform (frontend) | React, Next.js |
-| **OSINT CLI** | Passive reconnaissance tool for cybersecurity coursework | Go |
-| **ascii-art / ascii-art-web** | Text-to-ASCII art converter, containerized | Go, Docker (multi-stage Alpine) |
- 
 ## ✍️ Writing
  
 I write technical articles on **dev.to** — mostly about things I've actually built, broken, and figured out.
@@ -83,14 +68,6 @@ I write technical articles on **dev.to** — mostly about things I've actually b
 Recent topics include Lightning Network development, Go backend patterns, and building in a peer-learning environment.
  
 → [Read on dev.to](https://dev.to/blakcodes)
- 
-## 📊 GitHub Stats
- 
-![](https://github-readme-stats.vercel.app/api?username=walterhrad-pixel&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
- 
-![](https://streak-stats.demolab.com/?user=walterhrad-pixel&theme=dark&hide_border=false)
- 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=walterhrad-pixel&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
  
 ## 🎯 Currently
  
