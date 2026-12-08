@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-# 💫 About Me
+# About Me
  
 <div align="center">
 WALTER ONYANGO 
@@ -23,7 +23,7 @@ I build backend systems in Go, wrangle APIs, containerize things that shouldn't 
  
 When I'm not writing code, I'm writing articles on dev.to or breaking my Linux setup.
  
-## 💻 Tech Stack
+## Tech Stack
  
 **Languages**
  
@@ -61,7 +61,7 @@ When I'm not writing code, I'm writing articles on dev.to or breaking my Linux s
 ![Bitcoin](https://img.shields.io/badge/Bitcoin-F7931A?style=flat&logo=bitcoin&logoColor=white)
 ![Lightning Network](https://img.shields.io/badge/Lightning_Network-792EE5?style=flat&logo=lightning&logoColor=white)
 
-## ✍️ Writing
+## Writing
  
 I write technical articles on **dev.to** — mostly about things I've actually built, broken, and figured out.
  
@@ -69,14 +69,14 @@ Recent topics include Lightning Network development, Go backend patterns, and bu
  
 → [Read on dev.to](https://dev.to/blakcodes)
  
-## 🎯 Currently
+## Currently
  
 - Leading [KeepSafe](https://github.com/walterhrad-pixel/keepsafe) as project manager
 - Moving toward certifications in cloud security and ethical hacking
 ---
  
 <div align="center">
-*Based in Kisumu, Kenya 🇰🇪*
+*Based in Kenya 🇰🇪*
  
 [![](https://komarev.com/ghpvc/?username=walterhrad-pixel&color=6C63FF)](https://github.com/walterhrad-pixel)
  
